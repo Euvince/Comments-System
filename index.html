@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP : Système de commentaires</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./main.js" type="module" defer></script>
+</head>
+<body>
+
+    <aside id="modal"class="modal" aria-hidden="true" aria-labelledby="modal-title" role="dialog" style="display: none;">
+        <div class="modal-content stop-propagation">
+            <div class="flex">
+                <h4 class="modal-title font-bold text-2xl">Condition d'utilisations...</h4>
+                <button class="close-modal-btn text-white p-[5px] mr-8 font-bold bg-red-400 rounded-lg ml-auto">Fermer</button>
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque nisi tempora praesentium labore atque ut, quae doloribus quia deleniti nam. Amet, nobis sapiente cum perferendis magnam voluptates accusamus praesentium fugit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque nisi tempora praesentium labore atque ut, quae doloribus quia deleniti nam. Amet, nobis sapiente cum perferendis magnam voluptates accusamus praesentium fugit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque nisi tempora praesentium labore atque ut, quae doloribus quia deleniti nam. Amet, nobis sapiente cum perferendis magnam voluptates accusamus praesentium fugit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque nisi tempora praesentium labore atque ut, quae doloribus quia deleniti nam. Amet, nobis sapiente cum perferendis magnam voluptates accusamus praesentium fugit.</p>
+            <ol>
+                <li>Option de la boîte modale</li>
+                <li>Option de la boîte modale</li>
+                <li>Option de la boîte modale</li>
+            </ol>
+
+            <input class="rounded-lg p-2" type="text" name="" id="" style="margin: 12px 0;">
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+
+            <a class="font-bold" href="#" style="margin: 12px 0; color: rgb(11, 171, 235)">Autre lien de la boîte modale</a>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ut repellendus molestias similique impedit maxime id fugit iusto soluta porro sapiente hic harum at officia ipsum quos. Iusto, debitis libero.</p>
+        </div>
+    </aside>
+
+    <section class="container mx-auto mt-4 max-w-[900px]" id="comments-list">
+        <div class="flex">
+            <h1 class="font-bold text-4xl mb-3">Titre de notre article</h1>
+            <a class="open-modal font-bold ml-auto mt-2" href="#modal" style="color: rgb(11, 171, 235)">Afficher les conditions d'utilisation</a>
+        </div>
+        <p class="mb-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam tenetur autem earum aliquam temporibus. Distinctio voluptatem earum sint, repellat, fuga vel ducimus molestias aut in optio harum expedita inventore nisi.</p>
+        <ul>
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos deserunt nihil est consequuntur, ea aliquid eum quibusdam, nostrum reprehenderit similique, vero sapiente quae nemo architecto laboriosam quisquam necessitatibus autem repellendus?Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, quisquam voluptatem? Minima laudantium dolorum recusandae odio eum voluptate voluptatem, dolore eius provident. Omnis deserunt eaque suscipit libero non molestias doloremque.</li>
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos deserunt nihil est consequuntur, ea aliquid eum quibusdam, nostrum reprehenderit similique, vero sapiente quae nemo architecto laboriosam quisquam necessitatibus autem repellendus?Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, quisquam voluptatem? Minima laudantium dolorum recusandae odio eum voluptate voluptatem, dolore eius provident. Omnis deserunt eaque suscipit libero non molestias doloremque.</li>
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos deserunt nihil est consequuntur, ea aliquid eum quibusdam, nostrum reprehenderit similique, vero sapiente quae nemo architecto laboriosam quisquam necessitatibus autem repellendus?Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, quisquam voluptatem? Minima laudantium dolorum recusandae odio eum voluptate voluptatem, dolore eius provident. Omnis deserunt eaque suscipit libero non molestias doloremque.</li>
+        </ul>
+        <form
+            class="form w-[100%] my-5 p-3" action=""
+            data-endpoint="https://jsonplaceholder.typicode.com/comments"
+            data-template="comment-item-template"
+            data-target=".comments-ul"
+            data-elements='{"name" : ".comment-name", "email" : ".comment-email", "body" : ".comment-body"}'
+        >
+            <div class="my-3">
+                <input class="p-2 outline-none text-sm font-bold rounded-lg w-[48%]" type="text" placeholder="Titre" name="name">
+                <input class="p-2 outline-none text-sm font-bold rounded-lg w-[48%]" type="email" placeholder="Email" name="email">
+            </div>
+            <textarea class="my-3 p-2 outline-none text-sm font-bold rounded-lg" name="body" id="" rows="3" cols="99" placeholder="Contenu du commentaire"></textarea>
+            <div><button class="text-white p-[5px] font-bold  bg-sky-600 rounded-lg disabled:bg-sky-200">Ajouter</button></div>
+        </form>
+
+        <template id="alert-danger">
+            <div class="bg-red-300 w-[98%] m-4 rounded-lg p-3 font-bold text-white flex">
+                <span></span>
+                <button class="close-btn ml-auto bg-red-400 rounded-lg px-2">Fermé</button>
+            </div>
+        </template>
+
+        <template id="alert-success">
+            <div class="bg-green-300 w-[98%] m-4 rounded-lg p-3 font-bold text-white flex">
+                <span></span>
+                <button class="close-btn ml-auto bg-green-400 rounded-lg px-2">Fermé</button>
+            </div>
+        </template>
+
+        <template id="comment-item-template">
+            <div class="comment-item mb-3">
+                <h3 class="comment-name font-bold text-xl mb-2"></h3>
+                <li class="comment-email"></li>
+                <li class="comment-body"></li>
+            </div>
+        </template>
+
+
+        <div class="comments-ul"></div>
+
+        <div class="loader-parent flex justify-center items-center mt-3">
+            <div class="loader"
+                data-endpoint="https://jsonplaceholder.typicode.com/comments?_limit=3"
+                data-template="comment-item-template"
+                data-target=".comments-ul"
+                data-elements='{"name" : ".comment-name", "email" : ".comment-email", "body" : ".comment-body"}'
+            >
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
